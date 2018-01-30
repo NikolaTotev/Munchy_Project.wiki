@@ -8,4 +8,4 @@ The **_FoodManager_** class handles deserialization and storing of the **_FoodDe
 The _**RecipeManager **_class handles deserialization of the dictionary of recipes in the RecipeSaves file. It also handles sorting recipes based on the users preferences, type of recipe, what recipes the user has the ingredients for and what recipes are for breakfast, lunch and dinner. 
 
 ## 4. FoodManager
-The **_FoodManager _**class handles deserialization of the dictionary of recipes in the FoodData file. It handles storing the recipes in a dictionary that can be accesed by ProgramManager > FoodManag > Foods. The instance of the class is created an stored in the _**ProgramManager**_.
+The _**FoodManager **_class handles deserialization of the dictionary of recipes in the FoodData file. It handles storing the recipes in a dictionary that can be accesed by ProgramManager > FoodManag > Foods. The instance of the class is created an stored in the _**ProgramManager**_.
